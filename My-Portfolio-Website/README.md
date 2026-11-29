@@ -17,11 +17,3 @@ A responsive personal portfolio website built with HTML, CSS and JavaScript to i
 1. Download or clone this repository.
 2. Open `index.html` in a web browser.
 
-## Before publishing
-- Replace `your-email@example.com` with your email address.
-- Add your actual GitHub profile URL.
-- Review the education, skills and project descriptions so they accurately reflect your experience.
-- Add links to the individual project repositories.
-
-## Project status
-Website starter implementation. Update the content and verify the final appearance before submission.
